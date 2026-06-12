@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset (download from Kaggle — too large for git, see README)
+data/creditcard.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
